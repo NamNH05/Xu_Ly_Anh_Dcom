@@ -1,0 +1,78 @@
+{
+  "dark_low_mean": {
+    "path": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\mdai_rsna_project_x9N20BZa_images_2018-07-20-153330\\1.2.276.0.7230010.3.1.2.8323329.24300.1517874453.730172\\1.2.276.0.7230010.3.1.3.8323329.24300.1517874453.730171\\1.2.276.0.7230010.3.1.4.8323329.24300.1517874453.730173.dcm",
+    "sop_uid": "1.2.276.0.7230010.3.1.4.8323329.24300.1517874453.730173",
+    "view_position": "AP",
+    "photometric": "MONOCHROME2",
+    "inverted": false,
+    "has_rescale": false,
+    "has_window": false,
+    "raw_dtype": "uint8",
+    "shape": [
+      1024,
+      1024
+    ],
+    "mean": 41.66586780548096,
+    "std": 62.87227166205429,
+    "min": 0,
+    "max": 255,
+    "preprocessed_png": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\step2_output\\dark_low_mean.png"
+  },
+  "bright_high_mean": {
+    "path": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\mdai_rsna_project_x9N20BZa_images_2018-07-20-153330\\1.2.276.0.7230010.3.1.2.8323329.19983.1517874421.57098\\1.2.276.0.7230010.3.1.3.8323329.19983.1517874421.57097\\1.2.276.0.7230010.3.1.4.8323329.19983.1517874421.57099.dcm",
+    "sop_uid": "1.2.276.0.7230010.3.1.4.8323329.19983.1517874421.57099",
+    "view_position": "PA",
+    "photometric": "MONOCHROME2",
+    "inverted": false,
+    "has_rescale": false,
+    "has_window": false,
+    "raw_dtype": "uint8",
+    "shape": [
+      1024,
+      1024
+    ],
+    "mean": 191.06601905822754,
+    "std": 50.87158084565873,
+    "min": 0,
+    "max": 255,
+    "preprocessed_png": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\step2_output\\bright_high_mean.png"
+  },
+  "low_contrast_std": {
+    "path": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\mdai_rsna_project_x9N20BZa_images_2018-07-20-153330\\1.2.276.0.7230010.3.1.2.8323329.17471.1517874404.253774\\1.2.276.0.7230010.3.1.3.8323329.17471.1517874404.253773\\1.2.276.0.7230010.3.1.4.8323329.17471.1517874404.253775.dcm",
+    "sop_uid": "1.2.276.0.7230010.3.1.4.8323329.17471.1517874404.253775",
+    "view_position": "PA",
+    "photometric": "MONOCHROME2",
+    "inverted": false,
+    "has_rescale": false,
+    "has_window": false,
+    "raw_dtype": "uint8",
+    "shape": [
+      1024,
+      1024
+    ],
+    "mean": 112.72017669677734,
+    "std": 26.46359486223939,
+    "min": 0,
+    "max": 160,
+    "preprocessed_png": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\step2_output\\low_contrast_std.png"
+  },
+  "normal_median_std": {
+    "path": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\mdai_rsna_project_x9N20BZa_images_2018-07-20-153330\\1.2.276.0.7230010.3.1.2.8323329.7360.1517874331.187474\\1.2.276.0.7230010.3.1.3.8323329.7360.1517874331.187473\\1.2.276.0.7230010.3.1.4.8323329.7360.1517874331.187475.dcm",
+    "sop_uid": "1.2.276.0.7230010.3.1.4.8323329.7360.1517874331.187475",
+    "view_position": "PA",
+    "photometric": "MONOCHROME2",
+    "inverted": false,
+    "has_rescale": false,
+    "has_window": false,
+    "raw_dtype": "uint8",
+    "shape": [
+      1024,
+      1024
+    ],
+    "mean": 158.76681423187256,
+    "std": 60.35012924357702,
+    "min": 0,
+    "max": 252,
+    "preprocessed_png": "D:\\Visual studio code\\Xử lý ảnh\\Bao cao\\step2_output\\normal_median_std.png"
+  }
+}

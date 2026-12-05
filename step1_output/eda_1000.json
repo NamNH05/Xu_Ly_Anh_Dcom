@@ -1,0 +1,62 @@
+{
+  "sample_size": 1000,
+  "metadata": {
+    "Modality": {
+      "CR": 1000
+    },
+    "PhotometricInterpretation": {
+      "MONOCHROME2": 1000
+    },
+    "BitsAllocated": {
+      "8": 1000
+    },
+    "BitsStored": {
+      "8": 1000
+    },
+    "PixelRepresentation": {
+      "0": 1000
+    },
+    "Shape": {
+      "1024x1024": 1000
+    },
+    "HasWindowCenter": {
+      "Missing": 1000
+    },
+    "HasWindowWidth": {
+      "Missing": 1000
+    },
+    "HasRescaleSlope": {
+      "Missing": 1000
+    },
+    "HasRescaleIntercept": {
+      "Missing": 1000
+    },
+    "BodyPartExamined": {
+      "CHEST": 1000
+    },
+    "ViewPosition": {
+      "PA": 534,
+      "AP": 466
+    }
+  },
+  "pixel_min": {
+    "min": 0,
+    "median": 0.0,
+    "max": 21
+  },
+  "pixel_max": {
+    "min": 153,
+    "median": 255.0,
+    "max": 255
+  },
+  "pixel_mean": {
+    "min": 41.66586780548096,
+    "median": 119.22254943847656,
+    "max": 191.06601905822754
+  },
+  "pixel_std": {
+    "min": 26.46359486223939,
+    "median": 60.34034072683943,
+    "max": 90.12883229591901
+  }
+}

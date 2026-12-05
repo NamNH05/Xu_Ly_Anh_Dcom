@@ -1,0 +1,12 @@
+# Dataset / Data files
+mdai_rsna_project_x9N20BZa_images_2018-07-20-153330/
+pneumonia-challenge-dataset-adjudicated-kaggle_2018.zip
+*.zip
+*.dcm
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
